@@ -1,1 +1,3 @@
-Welcome to the ProgrammingMiniProject wiki!
+How to download and run game:
+
+

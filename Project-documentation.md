@@ -4,8 +4,8 @@ To download only the executable (game), download 'HorseRacev16'. To see the prog
 
 How to set up and run a server:
 
-Once the program is running, click on 'Create Game' in the main menu. This will print out the host's IP address. The host should then press click on 'Join Game', which creates the server. Additional players need to copy the IP address into the box underneath the 'Join Game' button, then also click 'Join Game' - the operation was successful if the player count increases. When all players joined the server, the game can be launched by clicking on 'Start Game'.
+Once the program is running, click on 'Create Game' in the main menu. This will create the server and print out the host's IP address. The host should then press click on 'Join Game' to join the game. Additional players need to copy the IP address into the box underneath the 'Join Game' button, then also click 'Join Game' - the operation was successful if the player count increases. When all players joined the server, the game can be launched by clicking on 'Start Game'. All players have to press 'Start Game' at the same time.
 
 How to play:
 
-Once in game, use W to move forward, and A and S to steer left and right respectively. Use SPACE to jump. After the countdown, move your horse and dodge obstacles to reach the finish line first and win.
+Once in game, use W to move forward, and A and S to steer left and right respectively. Use SPACE to jump. After the countdown, move your horse and dodge obstacles to reach the finish line first and win. If you hit a fence your horse will slow down for 1 second. If you want to leave or close the game while playing, press escape and choose what you want to do.

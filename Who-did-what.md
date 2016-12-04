@@ -1,7 +1,7 @@
 Client/Server:
 
-Client - Imre Báldy and Beatrix Ivicsics
-Server - Melanie Pedersen and Nikolaj Hansen
+TCP Client - Imre Báldy and Beatrix Ivicsics
+TCP Server - Melanie Pedersen and Nikolaj Hansen
 
 Game:
 

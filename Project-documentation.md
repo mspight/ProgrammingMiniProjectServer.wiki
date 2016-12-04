@@ -1,6 +1,8 @@
 How to download the game:
 
 To download only the executable (game), download 'HorseRacev16'. To see the program and code as well, download 'HorseRacev16game'. The game itself can be played from both, but for only playing the game, 'HorseRacev16' is more recommended.
+If you want to download the full project, go to this page and download the zipfile:
+https://drive.google.com/file/d/0BxnsivUwXwG_LWxzS0pSNldNRTQ/view?usp=sharing
 
 How to set up and run a server:
 

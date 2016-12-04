@@ -1,1 +1,1 @@
-Welcome to the ProgrammingMiniProject wiki!
+Welcome to the ProgrammingMiniProjectServer wiki!
